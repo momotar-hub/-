@@ -1,0 +1,6 @@
+{
+  "name": "MiraiBody - 未来の自分ビジュアライザー",
+  "description": "食事と運動の記録によって3ヶ月後・1年後・3年後の自分のリアルな姿と健康指標がリアルタイムに変化するヘルスケアアプリのインタラクティブUIモックアップ。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

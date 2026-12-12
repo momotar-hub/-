@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', 'Noto Sans JP', sans-serif;
+    --font-body: 'Noto Sans JP', 'Plus Jakarta Sans', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  body {
+    font-family: var(--font-body);
+    color: #111827;
+    background-color: #f5f6f8;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle custom scrollbar inside phone mockup frame */
+.phone-scroll {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.phone-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* Custom range slider for goal settings */
+input[type="range"].mirai-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  background: #e5e7eb;
+  outline: none;
+}
+
+input[type="range"].mirai-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: #111827;
+  border: 3px solid #ffffff;
+  box-shadow: 0 1px 4px rgba(17, 24, 39, 0.28);
+  cursor: pointer;
+  transition: transform 0.15s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+input[type="range"].mirai-range::-webkit-slider-thumb:active {
+  transform: scale(1.12);
+}
+
+input[type="range"].mirai-range::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: #111827;
+  border: 3px solid #ffffff;
+  box-shadow: 0 1px 4px rgba(17, 24, 39, 0.28);
+  cursor: pointer;
+}
+
+@keyframes mirai-scan {
+  0% {
+    transform: translateY(0%);
+  }
+  50% {
+    transform: translateY(340%);
+  }
+  100% {
+    transform: translateY(0%);
+  }
+}
+
+.animate-mirai-scan {
+  animation: mirai-scan 1.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
